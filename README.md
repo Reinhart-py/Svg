@@ -3,7 +3,7 @@
 A luxury SVG icon pack for accounting firms, accounting software, CRM, dashboards and similar business apps.
 
 * **115 icons** in **10 categories**
-* **3 styles:** `line`, `duotone` and `filled`
+* **4 styles:** `line`, `duotone`, `filled` and `signature`
 * **24 × 24 grid**, 1.5 px stroke, round corners and caps
 * Colour follows `currentColor`, so icons take the text colour wherever you put them
 
@@ -13,7 +13,7 @@ A luxury SVG icon pack for accounting firms, accounting software, CRM, dashboard
 
 ## See the icons
 
-Open `preview.html` in a browser. You can search, switch styles (Line, Duotone, Gold duotone, Filled), change the size, and switch between the Ivory and Midnight themes. Click any icon to copy its SVG code.
+Open `preview.html` in a browser. You can search, switch styles (Line, Duotone, Gold duotone, Filled, Signature), change the size, and switch between the Ivory and Midnight themes. Click any icon to copy its SVG code.
 
 The page needs a local web server for copy-to-clipboard to work:
 
@@ -32,7 +32,8 @@ Then open http://localhost:8766/preview.html
 | `svg/line/*.svg` | One file per icon, outline style |
 | `svg/duotone/*.svg` | One file per icon, with a tinted fill layer |
 | `svg/filled/*.svg` | One file per icon, solid single-colour style |
-| `dist/sprite-line.svg`, `dist/sprite-duotone.svg`, `dist/sprite-filled.svg` | All icons in one sprite file per style |
+| `svg/signature/*.svg` | One file per icon, solid style where every icon has its own distinctive design |
+| `dist/sprite-line.svg`, `dist/sprite-duotone.svg`, `dist/sprite-filled.svg`, `dist/sprite-signature.svg` | All icons in one sprite file per style |
 | `dist/aurum-icons.mjs` | JavaScript module with every icon plus a `toSvg()` helper |
 | `dist/react.mjs` | `<AurumIcon />` React component |
 | `dist/icons.json` | Names, categories and search tags |
@@ -71,7 +72,7 @@ import { AurumIcon } from 'aurum-icons/react';
 <AurumIcon name="invoice" variant="filled" size={20} />
 ```
 
-`variant` is `line`, `duotone` or `filled`.
+`variant` is `line`, `duotone`, `filled` or `signature`.
 
 **Gold accent on duotone.** The duotone fill sits in a group with the class `aurum-accent`. Restyle it with CSS:
 
@@ -79,7 +80,14 @@ import { AurumIcon } from 'aurum-icons/react';
 .aurum-accent { fill: #B8913A; opacity: .45; }
 ```
 
-**About the filled style.** Filled icons are one solid colour. The cut-out details are made with an SVG mask, so the icon still follows `currentColor`. Browsers, React and Figma all show them correctly. Each filled file has a mask id; `toSvg()` and `<AurumIcon />` make the id unique on every use, so it is safe to show the same icon many times on one page. If you paste the raw file inline many times yourself, give each copy its own id.
+**About the Signature style.** Signature is the premium solid set. Instead of a generic shape, each icon uses its own idea: time is a pocket watch with crown and bow, notifications are a concierge desk bell, help is a lifebuoy, forecast is a crystal ball with a chart inside, mail has a wax seal, purchases are a boutique shopping bag. They all share one design language so they still look like one family:
+
+* rectangular bodies have a 45° cut on the top-right corner (the "facet")
+* round badges are rosette seals or bezel rings
+* small gems, diamonds and sparkles are the jewellery accents
+* details are cut out of the solid shape, and objects on top sit behind a clean gap
+
+**About the filled and signature styles.** Filled and signature icons are one solid colour. The cut-out details are made with an SVG mask, so the icon still follows `currentColor`. Browsers, React and Figma all show them correctly. Each filled or signature file has a mask id; `toSvg()` and `<AurumIcon />` make the id unique on every use, so it is safe to show the same icon many times on one page. If you paste the raw file inline many times yourself, give each copy its own id.
 
 Suggested brand colours: ink navy `#14213D` with champagne gold `#B8913A`. On dark backgrounds use `#F3EEE3` and `#D4B062`.
 
@@ -103,7 +111,7 @@ Suggested brand colours: ink navy `#14213D` with champagne gold `#B8913A`. On da
 ## Add or change an icon
 
 1. Edit `src/icons.mjs`. Each icon has a `name`, a category (`cat`), search `tags`, its `line` drawing, and an optional `accent` shape used for duotone.
-   Then add a recipe for the filled style in `src/filled.mjs`: which parts are solid, which details are cut out, and which objects sit on top.
+   Then add a recipe for the filled style in `src/filled.mjs`, and a drawing for the signature style in `src/signature.mjs` (a list of layers: solid shapes plus the details cut out of them).
 2. Rebuild everything:
 
 ```powershell

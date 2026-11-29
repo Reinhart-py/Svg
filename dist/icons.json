@@ -6,7 +6,8 @@
   "styles": [
     "line",
     "duotone",
-    "filled"
+    "filled",
+    "signature"
   ],
   "categories": [
     "Accounting & Ledger",

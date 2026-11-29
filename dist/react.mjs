@@ -1,4 +1,4 @@
-// Aurum Icons React component — usage: <AurumIcon name="invoice" variant="duotone" size={20} />  (variant: line | duotone | filled)
+// Aurum Icons React component — usage: <AurumIcon name="invoice" variant="duotone" size={20} />  (variant: line | duotone | filled | signature)
 import { createElement } from 'react';
 import { icons } from './aurum-icons.mjs';
 let uid = 0;
@@ -10,7 +10,7 @@ export function AurumIcon({ name, variant = 'line', size = 24, strokeWidth = 1.5
     fill: 'none', stroke: 'currentColor', strokeWidth, strokeLinecap: 'round', strokeLinejoin: 'round',
     className: ('aurum-icon aurum-' + name + ' ' + className).trim(),
     role: title ? 'img' : undefined, 'aria-label': title, 'aria-hidden': title ? undefined : true,
-    dangerouslySetInnerHTML: { __html: (title ? '<title>' + title + '</title>' : '') + i[variant].replaceAll('aurum-f-' + name, 'aurum-f-' + name + '-' + (++uid)) },
+    dangerouslySetInnerHTML: { __html: (title ? '<title>' + title + '</title>' : '') + i[variant].replace(/(aurum-[fs]-[a-z0-9-]+)/g, '$1-' + (++uid)) },
     ...rest,
   });
 }
