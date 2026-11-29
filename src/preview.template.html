@@ -49,11 +49,11 @@
 <body>
 <header>
   <div class="brand"><h1>Aurum <span>Icons</span></h1><div class="stats" id="stats"></div></div>
-  <p class="sub">A luxury icon system for accounting, finance, CRM and dashboard software. 24px grid, 1.5px stroke, in line, duotone, filled and signature styles. Click any icon to copy its SVG.</p>
+  <p class="sub">A luxury icon system for accounting, finance, CRM and dashboard software. 24px grid, 1.5px stroke, in sleek, line, duotone, filled and signature styles. Click any icon to copy its SVG.</p>
 </header>
 <div class="bar">
   <label class="search"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5l5 5"/></svg><input id="q" placeholder="Search icons, e.g. invoice, tax, pipeline…" autocomplete="off"></label>
-  <div class="seg" id="style"><button data-v="line" class="on">Line</button><button data-v="duotone">Duotone</button><button data-v="gold">Gold duotone</button><button data-v="filled">Filled</button><button data-v="signature">Signature</button></div>
+  <div class="seg" id="style"><button data-v="sleek" class="on">Sleek</button><button data-v="line">Line</button><button data-v="duotone">Duotone</button><button data-v="gold">Gold duotone</button><button data-v="filled">Filled</button><button data-v="signature">Signature</button></div>
   <div class="seg" id="size"><button data-v="20">20</button><button data-v="24">24</button><button data-v="32" class="on">32</button><button data-v="48">48</button></div>
   <div class="seg" id="theme"><button data-v="ivory" class="on">Ivory</button><button data-v="midnight">Midnight</button></div>
 </div>
@@ -63,9 +63,9 @@
 <script>
 /*__DATA__*/
 const ATTRS = 'fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"';
-const state = { style: 'line', size: 32, q: '' };
+const state = { style: 'sleek', size: 32, q: '' };
 const $ = s => document.querySelector(s);
-const svgOf = (i, size) => `<svg xmlns="http://www.w3.org/2000/svg" width="${size}" height="${size}" viewBox="0 0 24 24" ${ATTRS}>${state.style === 'line' ? i.l : state.style === 'filled' ? i.f : state.style === 'signature' ? i.s : i.d}</svg>`;
+const svgOf = (i, size) => `<svg xmlns="http://www.w3.org/2000/svg" width="${size}" height="${size}" viewBox="0 0 24 24" ${ATTRS}>${state.style === 'sleek' ? i.k : state.style === 'line' ? i.l : state.style === 'filled' ? i.f : state.style === 'signature' ? i.s : i.d}</svg>`;
 function render() {
   const q = state.q.trim().toLowerCase();
   const list = ICONS.filter(i => !q || i.n.includes(q) || i.t.includes(q) || CATS[i.c].toLowerCase().includes(q));
@@ -97,7 +97,7 @@ $('#main').addEventListener('click', async e => {
   try { await navigator.clipboard.writeText(code); toast(`Copied ${i.n}.svg`); } catch { toast('Copy blocked by browser — open svg/ folder instead'); }
 });
 let tt; function toast(m) { const t = $('#toast'); t.textContent = m; t.classList.add('show'); clearTimeout(tt); tt = setTimeout(() => t.classList.remove('show'), 1600); }
-$('#foot').textContent = 'Files: svg/line, svg/duotone, svg/filled, svg/signature, dist/sprite-*.svg, dist/aurum-icons.mjs, dist/react.mjs, dist/icons.json';
+$('#foot').textContent = 'Files: svg/sleek, svg/line, svg/duotone, svg/filled, svg/signature, dist/sprite-*.svg, dist/aurum-icons.mjs, dist/react.mjs, dist/icons.json';
 render();
 </script>
 </body>

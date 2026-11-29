@@ -4,6 +4,7 @@
   "grid": 24,
   "stroke": 1.5,
   "styles": [
+    "sleek",
     "line",
     "duotone",
     "filled",

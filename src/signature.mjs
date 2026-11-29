@@ -243,9 +243,13 @@ const widen = (el, extra, def) => {
   return m ? el.replace(/stroke-width="[\d.]+"/, `stroke-width="${n(w)}"`) : el.replace(/\/>$/, ` stroke-width="${n(w)}"/>`);
 };
 
+export const helpers = { n, P, R, C, E, S, O, dots, gem, spark, cham, rosette, star5, gear, L };
 export function buildSignature(icon, id) {
   const layers = signature[icon.name];
   if (!layers) throw new Error('No signature drawing for ' + icon.name);
+  return buildLayers(layers, id);
+}
+export function buildLayers(layers, id) {
   const W = '#fff', K = '#000';
   let m = '';
   layers.forEach((layer, k) => {

@@ -3,7 +3,7 @@
 A luxury SVG icon pack for accounting firms, accounting software, CRM, dashboards and similar business apps.
 
 * **115 icons** in **10 categories**
-* **4 styles:** `line`, `duotone`, `filled` and `signature`
+* **5 styles:** `sleek` (recommended), `line`, `duotone`, `filled` and `signature`
 * **24 × 24 grid**, 1.5 px stroke, round corners and caps
 * Colour follows `currentColor`, so icons take the text colour wherever you put them
 
@@ -13,7 +13,7 @@ A luxury SVG icon pack for accounting firms, accounting software, CRM, dashboard
 
 ## See the icons
 
-Open `preview.html` in a browser. You can search, switch styles (Line, Duotone, Gold duotone, Filled, Signature), change the size, and switch between the Ivory and Midnight themes. Click any icon to copy its SVG code.
+Open `preview.html` in a browser. You can search, switch styles (Sleek, Line, Duotone, Gold duotone, Filled, Signature), change the size, and switch between the Ivory and Midnight themes. Click any icon to copy its SVG code.
 
 The page needs a local web server for copy-to-clipboard to work:
 
@@ -29,11 +29,12 @@ Then open http://localhost:8766/preview.html
 
 | Path | What it is |
 |---|---|
+| `svg/sleek/*.svg` | **Recommended.** Fine 1.25px line with one soft gold accent per icon |
 | `svg/line/*.svg` | One file per icon, outline style |
 | `svg/duotone/*.svg` | One file per icon, with a tinted fill layer |
 | `svg/filled/*.svg` | One file per icon, solid single-colour style |
 | `svg/signature/*.svg` | One file per icon, solid style where every icon has its own distinctive design |
-| `dist/sprite-line.svg`, `dist/sprite-duotone.svg`, `dist/sprite-filled.svg`, `dist/sprite-signature.svg` | All icons in one sprite file per style |
+| `dist/sprite-sleek.svg`, `dist/sprite-line.svg`, `dist/sprite-duotone.svg`, `dist/sprite-filled.svg`, `dist/sprite-signature.svg` | All icons in one sprite file per style |
 | `dist/aurum-icons.mjs` | JavaScript module with every icon plus a `toSvg()` helper |
 | `dist/react.mjs` | `<AurumIcon />` React component |
 | `dist/icons.json` | Names, categories and search tags |
@@ -72,12 +73,18 @@ import { AurumIcon } from 'aurum-icons/react';
 <AurumIcon name="invoice" variant="filled" size={20} />
 ```
 
-`variant` is `line`, `duotone`, `filled` or `signature`.
+`variant` is `sleek` (default), `line`, `duotone`, `filled` or `signature`.
 
 **Gold accent on duotone.** The duotone fill sits in a group with the class `aurum-accent`. Restyle it with CSS:
 
 ```css
 .aurum-accent { fill: #B8913A; opacity: .45; }
+```
+
+**About the Sleek style (recommended).** Sleek is the main look of the pack: thin 1.25px lines, tight corners and slim shapes, with one key part of each icon tinted in soft champagne gold (`#B8913A` at 30%). It is made for modern accounting, CRM and dashboard software. The gold sits in a group with the class `aurum-accent`, so you can recolour it with CSS:
+
+```css
+.aurum-accent { fill: #2E7D5B; opacity: .25; }
 ```
 
 **About the Signature style.** Signature is the premium solid set. Instead of a generic shape, each icon uses its own idea: time is a pocket watch with crown and bow, notifications are a concierge desk bell, help is a lifebuoy, forecast is a crystal ball with a chart inside, mail has a wax seal, purchases are a boutique shopping bag. They all share one design language so they still look like one family:
@@ -112,6 +119,7 @@ Suggested brand colours: ink navy `#14213D` with champagne gold `#B8913A`. On da
 
 1. Edit `src/icons.mjs`. Each icon has a `name`, a category (`cat`), search `tags`, its `line` drawing, and an optional `accent` shape used for duotone.
    Then add a recipe for the filled style in `src/filled.mjs`, and a drawing for the signature style in `src/signature.mjs` (a list of layers: solid shapes plus the details cut out of them).
+   The sleek style reuses the line drawing automatically. To give an icon a refined sleek-only drawing, add it to `src/sleek.mjs`.
 2. Rebuild everything:
 
 ```powershell
