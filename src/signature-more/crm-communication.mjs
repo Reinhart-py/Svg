@@ -1,4 +1,4 @@
-// Aurum Signature — CRM & Sales and Communication additions.
+// Signature icons: CRM & Sales, Communication.
 import { helpers } from '../signature.mjs';
 const { n, P, R, C, E, S, O, dots, gem, spark, cham, rosette, star5, starFacets, L, DOC, FOLD, CAL, RINGS, HEADER, DOLLAR } = helpers;
 

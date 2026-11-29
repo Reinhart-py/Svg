@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Aurum Icons — Preview</title>
+<title>Aurum Icons preview</title>
 <style>
   :root {
     --bg: #F7F4EE; --panel: #FFFFFF; --ink: #14213D; --muted: #6B7280; --line: #E7E1D6;
@@ -74,7 +74,7 @@ function render() {
     const items = list.filter(i => i.c === ci);
     if (!items.length) return;
     html += `<h2>${c} <small>${items.length}</small></h2><div class="grid">` +
-      items.map(i => `<div class="card" data-n="${i.n}" title="${i.n} — click to copy SVG">${svgOf(i, state.size)}<div class="n">${i.n}</div></div>`).join('') + '</div>';
+      items.map(i => `<div class="card" data-n="${i.n}" title="${i.n} (click to copy SVG)">${svgOf(i, state.size)}<div class="n">${i.n}</div></div>`).join('') + '</div>';
   });
   $('#main').innerHTML = html || '<p class="empty">No icons match that search.</p>';
   $('#stats').textContent = `${ICONS.length} icons · ${CATS.length} categories · v${VERSION}` + (state.style !== 'signature' ? ` · showing the ${list.length} core icons that have this style` : '');
@@ -94,7 +94,7 @@ $('#main').addEventListener('click', async e => {
   const c = e.target.closest('.card'); if (!c) return;
   const i = ICONS.find(x => x.n === c.dataset.n);
   const code = svgOf(i, 24);
-  try { await navigator.clipboard.writeText(code); toast(`Copied ${i.n}.svg`); } catch { toast('Copy blocked by browser — open svg/ folder instead'); }
+  try { await navigator.clipboard.writeText(code); toast(`Copied ${i.n}.svg`); } catch { toast('Copy blocked by the browser. Use the svg/ folder instead.'); }
 });
 let tt; function toast(m) { const t = $('#toast'); t.textContent = m; t.classList.add('show'); clearTimeout(tt); tt = setTimeout(() => t.classList.remove('show'), 1600); }
 $('#foot').textContent = 'Files: svg/<style>/<name>.svg · catalog: CATALOG.md and dist/icons.json · command line: node bin/aurum.mjs help';

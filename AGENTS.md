@@ -1,4 +1,6 @@
-# Instructions for AI agents
+# Using this repo with AI coding tools
+
+This file is for AI coding tools such as Claude Code, Antigravity, Codex and Cursor. People can read it too.
 
 This repository is an **icon pack**. It has about 500 SVG icons for accounting, finance, CRM, HR, inventory and dashboard software.
 

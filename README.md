@@ -7,7 +7,7 @@ About **500 luxury SVG icons** for accounting, finance, CRM, HR, inventory and d
 - Every icon comes in the **Signature** style. 115 core icons also come in 4 more styles.
 - Ready to use in any website or app. No install needed.
 
-**Using an AI agent?** Point it to [`AGENTS.md`](AGENTS.md). It explains everything an agent needs.
+**Working with an AI coding tool** (Claude Code, Antigravity, Codex, Cursor)? Tell it to read [`AGENTS.md`](AGENTS.md) first.
 
 ---
 
@@ -129,7 +129,7 @@ import { AurumIcon } from './dist/react.mjs';
 | `dist/react.mjs` | React component |
 | `bin/aurum.mjs` | Command-line tool |
 | `CATALOG.md` | The full list, easy to read |
-| `AGENTS.md` | Instructions for AI agents |
+| `AGENTS.md` | Guide for AI coding tools |
 | `preview.html` | Icon browser |
 | `src/` | Source drawings and build script |
 

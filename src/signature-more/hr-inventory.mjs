@@ -1,4 +1,4 @@
-// Aurum Signature — HR & Payroll and Inventory additions.
+// Signature icons: HR & Payroll, Inventory.
 import { helpers } from '../signature.mjs';
 const { P, R, C, E, S, O, dots, gem, spark, cham, rosette, star5, gear, L, DOC, FOLD, CAL, RINGS, HEADER, DOLLAR } = helpers;
 

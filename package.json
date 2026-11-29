@@ -17,7 +17,9 @@
     "preview.html",
     "README.md",
     "AGENTS.md",
-    "CATALOG.md"
+    "CATALOG.md",
+    "CLAUDE.md",
+    "GEMINI.md"
   ],
   "scripts": {
     "build": "node src/build.mjs",

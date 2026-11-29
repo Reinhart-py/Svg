@@ -50,4 +50,4 @@ for (const i of icons || []) {
 for (const k of Object.keys(drawings || {})) if (!seen.has(k)) errors.push(`[${k}] has a drawing but no entry in icons`);
 
 if (errors.length) { console.log(errors.join('\n')); console.log(`\n${errors.length} problem(s).`); process.exit(1); }
-console.log(`OK — ${icons.length} icons pass.`);
+console.log(`OK: ${icons.length} icons pass.`);

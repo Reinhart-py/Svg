@@ -1,4 +1,4 @@
-// Aurum Signature — Dashboards & Reports + Documents expansion.
+// Signature icons: Dashboards & Reports, Documents.
 import { helpers } from '../signature.mjs';
 const { P, R, C, E, S, O, dots, gem, spark, cham, rosette, star5, L, DOC, FOLD } = helpers;
 

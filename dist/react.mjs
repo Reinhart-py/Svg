@@ -1,4 +1,4 @@
-// Aurum Icons React component — <AurumIcon name="invoice" /> (style: signature by default; core icons also have sleek | line | duotone | filled)
+// Aurum Icons React component. Usage: <AurumIcon name="invoice" /> (style: signature by default; core icons also have sleek | line | duotone | filled)
 import { createElement } from 'react';
 import { icons } from './aurum-icons.mjs';
 let uid = 0;

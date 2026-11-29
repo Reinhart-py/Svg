@@ -1,4 +1,4 @@
-// Aurum Icons — source definitions.
+// Aurum Icons: source definitions.
 // Grid: 24x24, live area 2–22, stroke 1.5, round caps/joins.
 // `line`   = stroked outline elements (inherit stroke from root <svg>).
 // `accent` = filled shapes used only by the duotone style (tinted layer).

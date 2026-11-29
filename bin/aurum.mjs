@@ -8,7 +8,7 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const { catalog, categories, styles, toSvg, find } = await import(pathToFileURL(join(ROOT, 'dist/aurum-icons.mjs')).href);
 
-const HELP = `Aurum Icons — ${catalog.length} icons, ${categories.length} categories, ${styles.length} styles.
+const HELP = `Aurum Icons: ${catalog.length} icons, ${categories.length} categories, ${styles.length} styles.
 
 USAGE
   node bin/aurum.mjs <command> [options]
@@ -29,7 +29,7 @@ OPTIONS
   --color <css>        Icon colour, e.g. "#14213D" (default: currentColor, follows text colour)
   --out <folder>       Where export saves files (default ./aurum-icons-export)
   --all                With export: every icon
-  --json               Print results as JSON (good for scripts and AI agents)
+  --json               Print results as JSON (handy for scripts and AI tools)
 
 EXAMPLES
   node bin/aurum.mjs search invoice

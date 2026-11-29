@@ -1,4 +1,4 @@
-// Aurum Sleek — refined fine-line style for premium business software.
+// Aurum Sleek: refined fine-line style for premium business software.
 // Rules: 24 grid, live area 3–21, stroke 1.25, corner radius 2 (1 on small parts),
 // slim proportions, at most two inner details, no blobs or chunky fills.
 // `accent` is an optional soft tint (duotone) used for one key shape per icon.

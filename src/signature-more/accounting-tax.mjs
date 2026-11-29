@@ -1,4 +1,4 @@
-// Aurum Signature — Accounting & Ledger and Tax & Compliance additions.
+// Signature icons: Accounting & Ledger, Tax & Compliance.
 import { helpers } from '../signature.mjs';
 const { n, P, R, C, E, S, O, dots, gem, spark, cham, rosette, L, DOC, FOLD, CAL, RINGS, HEADER, DOLLAR } = helpers;
 

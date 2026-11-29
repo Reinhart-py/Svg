@@ -1,4 +1,4 @@
-// Aurum Signature — a solid style where every icon has its own distinctive metaphor,
+// Aurum Signature: a solid style where every icon has its own distinctive metaphor,
 // tied together by one design DNA:
 //   • rectangular bodies get a 45° chamfer on the top-right corner (the "facet")
 //   • round badges are rosette seals or bezel rings
