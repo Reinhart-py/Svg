@@ -1,0 +1,1263 @@
+{
+  "name": "Aurum Icons",
+  "version": "1.0.0",
+  "grid": 24,
+  "stroke": 1.5,
+  "styles": [
+    "line",
+    "duotone"
+  ],
+  "categories": [
+    "Accounting & Ledger",
+    "Invoices & Payments",
+    "Banking & Finance",
+    "Tax & Compliance",
+    "CRM & Sales",
+    "Dashboards & Reports",
+    "Documents",
+    "HR & Payroll",
+    "Inventory",
+    "System & App"
+  ],
+  "count": 115,
+  "icons": [
+    {
+      "name": "ledger",
+      "category": "Accounting & Ledger",
+      "tags": [
+        "book",
+        "accounts",
+        "general",
+        "ledger"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "journal-entry",
+      "category": "Accounting & Ledger",
+      "tags": [
+        "journal",
+        "write",
+        "post",
+        "entry"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "chart-of-accounts",
+      "category": "Accounting & Ledger",
+      "tags": [
+        "hierarchy",
+        "tree",
+        "structure",
+        "org"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "balance-scale",
+      "category": "Accounting & Ledger",
+      "tags": [
+        "balance",
+        "sheet",
+        "scale",
+        "legal",
+        "equity"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "profit-loss",
+      "category": "Accounting & Ledger",
+      "tags": [
+        "p&l",
+        "income",
+        "statement",
+        "gain",
+        "loss"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "reconcile",
+      "category": "Accounting & Ledger",
+      "tags": [
+        "reconciliation",
+        "match",
+        "bank",
+        "sync",
+        "check"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "audit",
+      "category": "Accounting & Ledger",
+      "tags": [
+        "audit",
+        "review",
+        "inspect",
+        "search",
+        "document"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "close-period",
+      "category": "Accounting & Ledger",
+      "tags": [
+        "lock",
+        "period",
+        "year",
+        "end",
+        "closing"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "trial-balance",
+      "category": "Accounting & Ledger",
+      "tags": [
+        "trial",
+        "balance",
+        "columns",
+        "totals",
+        "debit",
+        "credit"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "double-entry",
+      "category": "Accounting & Ledger",
+      "tags": [
+        "t",
+        "account",
+        "debit",
+        "credit"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "calculator",
+      "category": "Accounting & Ledger",
+      "tags": [
+        "calculate",
+        "math",
+        "compute"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "coins-stack",
+      "category": "Accounting & Ledger",
+      "tags": [
+        "assets",
+        "money",
+        "capital",
+        "stack"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "invoice",
+      "category": "Invoices & Payments",
+      "tags": [
+        "bill",
+        "invoice",
+        "document"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "receipt",
+      "category": "Invoices & Payments",
+      "tags": [
+        "receipt",
+        "bill",
+        "paid"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "estimate",
+      "category": "Invoices & Payments",
+      "tags": [
+        "quote",
+        "estimate",
+        "proposal",
+        "clipboard"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "credit-note",
+      "category": "Invoices & Payments",
+      "tags": [
+        "credit",
+        "note",
+        "minus",
+        "refund",
+        "document"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "recurring-bill",
+      "category": "Invoices & Payments",
+      "tags": [
+        "subscription",
+        "repeat",
+        "recurring",
+        "invoice"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "overdue",
+      "category": "Invoices & Payments",
+      "tags": [
+        "overdue",
+        "late",
+        "due",
+        "date",
+        "clock",
+        "invoice"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "credit-card",
+      "category": "Invoices & Payments",
+      "tags": [
+        "card",
+        "payment",
+        "debit",
+        "visa"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "cash",
+      "category": "Invoices & Payments",
+      "tags": [
+        "banknote",
+        "money",
+        "cash",
+        "bill"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "payment-received",
+      "category": "Invoices & Payments",
+      "tags": [
+        "paid",
+        "payment",
+        "success",
+        "card",
+        "check"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "refund",
+      "category": "Invoices & Payments",
+      "tags": [
+        "refund",
+        "return",
+        "money",
+        "back"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "wallet",
+      "category": "Invoices & Payments",
+      "tags": [
+        "wallet",
+        "balance",
+        "funds"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "price-tag",
+      "category": "Invoices & Payments",
+      "tags": [
+        "price",
+        "tag",
+        "discount",
+        "label"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "bank",
+      "category": "Banking & Finance",
+      "tags": [
+        "bank",
+        "institution",
+        "finance"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "transfer",
+      "category": "Banking & Finance",
+      "tags": [
+        "transfer",
+        "send",
+        "move",
+        "swap"
+      ],
+      "duotone": false
+    },
+    {
+      "name": "coins",
+      "category": "Banking & Finance",
+      "tags": [
+        "currency",
+        "multi",
+        "currency",
+        "money",
+        "coins"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "cash-flow",
+      "category": "Banking & Finance",
+      "tags": [
+        "cash",
+        "flow",
+        "movement"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "vault",
+      "category": "Banking & Finance",
+      "tags": [
+        "safe",
+        "vault",
+        "savings",
+        "secure"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "interest-rate",
+      "category": "Banking & Finance",
+      "tags": [
+        "percent",
+        "interest",
+        "rate",
+        "loan"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "growth",
+      "category": "Banking & Finance",
+      "tags": [
+        "investment",
+        "growth",
+        "sprout",
+        "plant"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "exchange",
+      "category": "Banking & Finance",
+      "tags": [
+        "exchange",
+        "swap",
+        "convert",
+        "fx"
+      ],
+      "duotone": false
+    },
+    {
+      "name": "cheque",
+      "category": "Banking & Finance",
+      "tags": [
+        "cheque",
+        "check",
+        "payment",
+        "signature"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "tax",
+      "category": "Tax & Compliance",
+      "tags": [
+        "tax",
+        "vat",
+        "percent",
+        "document"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "approval-stamp",
+      "category": "Tax & Compliance",
+      "tags": [
+        "stamp",
+        "approve",
+        "seal",
+        "official"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "shield-check",
+      "category": "Tax & Compliance",
+      "tags": [
+        "compliance",
+        "secure",
+        "protected",
+        "verified"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "calendar-check",
+      "category": "Tax & Compliance",
+      "tags": [
+        "filing",
+        "deadline",
+        "done",
+        "scheduled"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "certificate",
+      "category": "Tax & Compliance",
+      "tags": [
+        "certificate",
+        "license",
+        "credential"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "checklist",
+      "category": "Tax & Compliance",
+      "tags": [
+        "checklist",
+        "policy",
+        "requirements",
+        "todo"
+      ],
+      "duotone": false
+    },
+    {
+      "name": "user",
+      "category": "CRM & Sales",
+      "tags": [
+        "contact",
+        "person",
+        "customer",
+        "profile"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "users",
+      "category": "CRM & Sales",
+      "tags": [
+        "team",
+        "group",
+        "customers",
+        "people"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "add-contact",
+      "category": "CRM & Sales",
+      "tags": [
+        "new",
+        "lead",
+        "add",
+        "user"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "building",
+      "category": "CRM & Sales",
+      "tags": [
+        "company",
+        "organization",
+        "account",
+        "office"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "funnel",
+      "category": "CRM & Sales",
+      "tags": [
+        "sales",
+        "funnel",
+        "leads",
+        "filter",
+        "conversion"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "briefcase",
+      "category": "CRM & Sales",
+      "tags": [
+        "deal",
+        "business",
+        "opportunity",
+        "work"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "pipeline",
+      "category": "CRM & Sales",
+      "tags": [
+        "pipeline",
+        "kanban",
+        "stages",
+        "board"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "phone",
+      "category": "CRM & Sales",
+      "tags": [
+        "call",
+        "phone",
+        "contact"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "mail",
+      "category": "CRM & Sales",
+      "tags": [
+        "email",
+        "envelope",
+        "message"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "chat",
+      "category": "CRM & Sales",
+      "tags": [
+        "message",
+        "conversation",
+        "comment"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "video-call",
+      "category": "CRM & Sales",
+      "tags": [
+        "meeting",
+        "video",
+        "conference"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "note",
+      "category": "CRM & Sales",
+      "tags": [
+        "note",
+        "memo",
+        "sticky"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "task",
+      "category": "CRM & Sales",
+      "tags": [
+        "task",
+        "done",
+        "follow",
+        "up",
+        "checkbox"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "star",
+      "category": "CRM & Sales",
+      "tags": [
+        "favorite",
+        "vip",
+        "rating"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "crown",
+      "category": "CRM & Sales",
+      "tags": [
+        "premium",
+        "vip",
+        "key",
+        "account",
+        "luxury"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "contact-card",
+      "category": "CRM & Sales",
+      "tags": [
+        "contact",
+        "card",
+        "id",
+        "vcard"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "map-pin",
+      "category": "CRM & Sales",
+      "tags": [
+        "location",
+        "address",
+        "branch"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "dashboard",
+      "category": "Dashboards & Reports",
+      "tags": [
+        "dashboard",
+        "overview",
+        "widgets",
+        "home"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "bar-chart",
+      "category": "Dashboards & Reports",
+      "tags": [
+        "bar",
+        "chart",
+        "statistics",
+        "report"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "line-chart",
+      "category": "Dashboards & Reports",
+      "tags": [
+        "line",
+        "chart",
+        "trend",
+        "analytics"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "pie-chart",
+      "category": "Dashboards & Reports",
+      "tags": [
+        "pie",
+        "chart",
+        "share",
+        "breakdown"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "trend-up",
+      "category": "Dashboards & Reports",
+      "tags": [
+        "increase",
+        "growth",
+        "up",
+        "revenue"
+      ],
+      "duotone": false
+    },
+    {
+      "name": "trend-down",
+      "category": "Dashboards & Reports",
+      "tags": [
+        "decrease",
+        "decline",
+        "down",
+        "expense"
+      ],
+      "duotone": false
+    },
+    {
+      "name": "gauge",
+      "category": "Dashboards & Reports",
+      "tags": [
+        "kpi",
+        "gauge",
+        "performance",
+        "meter"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "forecast",
+      "category": "Dashboards & Reports",
+      "tags": [
+        "forecast",
+        "projection",
+        "prediction"
+      ],
+      "duotone": false
+    },
+    {
+      "name": "report",
+      "category": "Dashboards & Reports",
+      "tags": [
+        "report",
+        "document",
+        "analytics"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "target",
+      "category": "Dashboards & Reports",
+      "tags": [
+        "goal",
+        "target",
+        "budget",
+        "objective"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "activity",
+      "category": "Dashboards & Reports",
+      "tags": [
+        "activity",
+        "pulse",
+        "analytics",
+        "live"
+      ],
+      "duotone": false
+    },
+    {
+      "name": "table",
+      "category": "Dashboards & Reports",
+      "tags": [
+        "table",
+        "spreadsheet",
+        "grid",
+        "data"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "filter",
+      "category": "Dashboards & Reports",
+      "tags": [
+        "filter",
+        "sort",
+        "refine"
+      ],
+      "duotone": false
+    },
+    {
+      "name": "download",
+      "category": "Dashboards & Reports",
+      "tags": [
+        "download",
+        "export",
+        "save"
+      ],
+      "duotone": false
+    },
+    {
+      "name": "upload",
+      "category": "Dashboards & Reports",
+      "tags": [
+        "upload",
+        "import"
+      ],
+      "duotone": false
+    },
+    {
+      "name": "document",
+      "category": "Documents",
+      "tags": [
+        "file",
+        "document",
+        "page"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "folder",
+      "category": "Documents",
+      "tags": [
+        "folder",
+        "directory",
+        "files"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "contract",
+      "category": "Documents",
+      "tags": [
+        "contract",
+        "agreement",
+        "signed"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "fountain-pen",
+      "category": "Documents",
+      "tags": [
+        "e-sign",
+        "signature",
+        "pen",
+        "nib"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "paperclip",
+      "category": "Documents",
+      "tags": [
+        "attachment",
+        "attach",
+        "file"
+      ],
+      "duotone": false
+    },
+    {
+      "name": "archive",
+      "category": "Documents",
+      "tags": [
+        "archive",
+        "box",
+        "storage"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "scan",
+      "category": "Documents",
+      "tags": [
+        "scan",
+        "ocr",
+        "capture"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "copy",
+      "category": "Documents",
+      "tags": [
+        "copy",
+        "duplicate",
+        "clone"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "printer",
+      "category": "Documents",
+      "tags": [
+        "print",
+        "printer"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "employee-badge",
+      "category": "HR & Payroll",
+      "tags": [
+        "employee",
+        "id",
+        "badge",
+        "staff"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "payslip",
+      "category": "HR & Payroll",
+      "tags": [
+        "payslip",
+        "salary",
+        "wage",
+        "pay",
+        "stub"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "timesheet",
+      "category": "HR & Payroll",
+      "tags": [
+        "timesheet",
+        "hours",
+        "attendance"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "clock",
+      "category": "HR & Payroll",
+      "tags": [
+        "time",
+        "clock",
+        "hours",
+        "schedule"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "umbrella",
+      "category": "HR & Payroll",
+      "tags": [
+        "leave",
+        "insurance",
+        "cover",
+        "benefit"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "user-check",
+      "category": "HR & Payroll",
+      "tags": [
+        "approved",
+        "verified",
+        "employee"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "payroll",
+      "category": "HR & Payroll",
+      "tags": [
+        "payroll",
+        "salary",
+        "employees",
+        "run",
+        "pay"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "award",
+      "category": "HR & Payroll",
+      "tags": [
+        "award",
+        "medal",
+        "recognition",
+        "bonus"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "package",
+      "category": "Inventory",
+      "tags": [
+        "package",
+        "box",
+        "product",
+        "item"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "warehouse",
+      "category": "Inventory",
+      "tags": [
+        "warehouse",
+        "storage",
+        "stock",
+        "depot"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "truck",
+      "category": "Inventory",
+      "tags": [
+        "delivery",
+        "shipping",
+        "logistics"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "cart",
+      "category": "Inventory",
+      "tags": [
+        "purchase",
+        "order",
+        "cart",
+        "buy"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "barcode",
+      "category": "Inventory",
+      "tags": [
+        "barcode",
+        "sku",
+        "scan",
+        "product"
+      ],
+      "duotone": false
+    },
+    {
+      "name": "layers",
+      "category": "Inventory",
+      "tags": [
+        "stock",
+        "levels",
+        "layers",
+        "categories"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "settings",
+      "category": "System & App",
+      "tags": [
+        "settings",
+        "gear",
+        "preferences",
+        "configure"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "sliders",
+      "category": "System & App",
+      "tags": [
+        "adjust",
+        "controls",
+        "options"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "lock",
+      "category": "System & App",
+      "tags": [
+        "secure",
+        "lock",
+        "private",
+        "password"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "key",
+      "category": "System & App",
+      "tags": [
+        "access",
+        "permission",
+        "role",
+        "api"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "bell",
+      "category": "System & App",
+      "tags": [
+        "notification",
+        "alert",
+        "reminder"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "search",
+      "category": "System & App",
+      "tags": [
+        "search",
+        "find",
+        "magnifier"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "sync",
+      "category": "System & App",
+      "tags": [
+        "sync",
+        "refresh",
+        "update"
+      ],
+      "duotone": false
+    },
+    {
+      "name": "link",
+      "category": "System & App",
+      "tags": [
+        "link",
+        "url",
+        "chain",
+        "connect"
+      ],
+      "duotone": false
+    },
+    {
+      "name": "plug",
+      "category": "System & App",
+      "tags": [
+        "integration",
+        "connector",
+        "plugin",
+        "api"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "cloud",
+      "category": "System & App",
+      "tags": [
+        "cloud",
+        "backup",
+        "online",
+        "saas"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "home",
+      "category": "System & App",
+      "tags": [
+        "home",
+        "start",
+        "main"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "calendar",
+      "category": "System & App",
+      "tags": [
+        "calendar",
+        "date",
+        "schedule"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "pencil",
+      "category": "System & App",
+      "tags": [
+        "edit",
+        "modify",
+        "write"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "trash",
+      "category": "System & App",
+      "tags": [
+        "delete",
+        "remove",
+        "bin"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "globe",
+      "category": "System & App",
+      "tags": [
+        "global",
+        "international",
+        "language",
+        "web"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "check-circle",
+      "category": "System & App",
+      "tags": [
+        "success",
+        "done",
+        "complete"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "plus-circle",
+      "category": "System & App",
+      "tags": [
+        "add",
+        "new",
+        "create"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "info",
+      "category": "System & App",
+      "tags": [
+        "information",
+        "about",
+        "details"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "help",
+      "category": "System & App",
+      "tags": [
+        "help",
+        "support",
+        "question",
+        "faq"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "alert",
+      "category": "System & App",
+      "tags": [
+        "warning",
+        "caution",
+        "error"
+      ],
+      "duotone": true
+    },
+    {
+      "name": "diamond",
+      "category": "System & App",
+      "tags": [
+        "premium",
+        "luxury",
+        "gold",
+        "tier"
+      ],
+      "duotone": true
+    }
+  ]
+}

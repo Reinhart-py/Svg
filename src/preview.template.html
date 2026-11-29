@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aurum Icons — Preview</title>
+<style>
+  :root {
+    --bg: #F7F4EE; --panel: #FFFFFF; --ink: #14213D; --muted: #6B7280; --line: #E7E1D6;
+    --gold: #B8913A; --gold-soft: #E9DDBF; --icon: #14213D; --accent: #B8913A;
+  }
+  [data-theme="midnight"] {
+    --bg: #0B1324; --panel: #111B31; --ink: #F3EEE3; --muted: #93A0B8; --line: #1F2B45;
+    --gold: #D4B062; --gold-soft: #3A3322; --icon: #F3EEE3; --accent: #D4B062;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 14px/1.5 "Segoe UI", system-ui, -apple-system, sans-serif; transition: background .25s, color .25s; }
+  header { padding: 48px 6vw 28px; border-bottom: 1px solid var(--line); }
+  .brand { display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap; }
+  h1 { font: 500 44px/1.1 "Iowan Old Style", "Palatino Linotype", Georgia, serif; margin: 0; letter-spacing: .5px; }
+  h1 span { color: var(--gold); }
+  .sub { color: var(--muted); margin: 10px 0 0; max-width: 640px; }
+  .stats { color: var(--gold); font-size: 12px; letter-spacing: 2px; text-transform: uppercase; }
+  .bar { position: sticky; top: 0; z-index: 5; display: flex; gap: 14px; flex-wrap: wrap; align-items: center;
+         padding: 14px 6vw; background: color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
+  .search { flex: 1 1 240px; display: flex; align-items: center; gap: 8px; background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 0 12px; }
+  .search input { flex: 1; border: 0; outline: 0; background: transparent; color: var(--ink); font: inherit; padding: 10px 0; }
+  .seg { display: inline-flex; background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 3px; }
+  .seg button { border: 0; background: transparent; color: var(--muted); font: inherit; font-size: 13px; padding: 6px 12px; border-radius: 7px; cursor: pointer; }
+  .seg button.on { background: var(--ink); color: var(--bg); }
+  main { padding: 10px 6vw 80px; }
+  h2 { font: 500 22px "Iowan Old Style", "Palatino Linotype", Georgia, serif; margin: 36px 0 14px; display: flex; align-items: center; gap: 12px; }
+  h2 small { font: 12px "Segoe UI", sans-serif; color: var(--muted); letter-spacing: 1px; }
+  h2::after { content: ""; flex: 1; height: 1px; background: linear-gradient(90deg, var(--gold-soft), transparent); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(112px, 1fr)); gap: 12px; }
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 20px 8px 12px; text-align: center; cursor: pointer;
+          transition: transform .15s, border-color .15s, box-shadow .15s; color: var(--icon); position: relative; }
+  .card:hover { transform: translateY(-2px); border-color: var(--gold); box-shadow: 0 8px 24px -12px rgba(20,33,61,.35); }
+  .card svg { display: block; margin: 0 auto 12px; }
+  .card .n { font-size: 11.5px; color: var(--muted); word-break: break-word; }
+  body.gold .aurum-accent { fill: var(--accent); opacity: .45; }
+  .toast { position: fixed; bottom: 24px; left: 50%; transform: translate(-50%, 20px); opacity: 0; background: var(--ink); color: var(--bg);
+           padding: 10px 18px; border-radius: 10px; transition: .2s; pointer-events: none; }
+  .toast.show { opacity: 1; transform: translate(-50%, 0); }
+  .empty { color: var(--muted); padding: 40px 0; }
+  footer { color: var(--muted); font-size: 12px; padding: 0 6vw 40px; }
+</style>
+</head>
+<body>
+<header>
+  <div class="brand"><h1>Aurum <span>Icons</span></h1><div class="stats" id="stats"></div></div>
+  <p class="sub">A luxury icon system for accounting, finance, CRM and dashboard software. 24px grid, 1.5px stroke, line and duotone styles. Click any icon to copy its SVG.</p>
+</header>
+<div class="bar">
+  <label class="search"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5l5 5"/></svg><input id="q" placeholder="Search icons, e.g. invoice, tax, pipeline…" autocomplete="off"></label>
+  <div class="seg" id="style"><button data-v="line" class="on">Line</button><button data-v="duotone">Duotone</button><button data-v="gold">Gold duotone</button></div>
+  <div class="seg" id="size"><button data-v="20">20</button><button data-v="24">24</button><button data-v="32" class="on">32</button><button data-v="48">48</button></div>
+  <div class="seg" id="theme"><button data-v="ivory" class="on">Ivory</button><button data-v="midnight">Midnight</button></div>
+</div>
+<main id="main"></main>
+<footer id="foot"></footer>
+<div class="toast" id="toast"></div>
+<script>
+/*__DATA__*/
+const ATTRS = 'fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"';
+const state = { style: 'line', size: 32, q: '' };
+const $ = s => document.querySelector(s);
+const svgOf = (i, size) => `<svg xmlns="http://www.w3.org/2000/svg" width="${size}" height="${size}" viewBox="0 0 24 24" ${ATTRS}>${state.style === 'line' ? i.l : i.d}</svg>`;
+function render() {
+  const q = state.q.trim().toLowerCase();
+  const list = ICONS.filter(i => !q || i.n.includes(q) || i.t.includes(q) || CATS[i.c].toLowerCase().includes(q));
+  let html = '';
+  CATS.forEach((c, ci) => {
+    const items = list.filter(i => i.c === ci);
+    if (!items.length) return;
+    html += `<h2>${c} <small>${items.length}</small></h2><div class="grid">` +
+      items.map(i => `<div class="card" data-n="${i.n}" title="${i.n} — click to copy SVG">${svgOf(i, state.size)}<div class="n">${i.n}</div></div>`).join('') + '</div>';
+  });
+  $('#main').innerHTML = html || '<p class="empty">No icons match that search.</p>';
+  $('#stats').textContent = `${ICONS.length} icons · ${CATS.length} categories · v${VERSION}`;
+}
+function seg(id, fn) {
+  $(id).addEventListener('click', e => {
+    const b = e.target.closest('button'); if (!b) return;
+    $(id).querySelectorAll('button').forEach(x => x.classList.toggle('on', x === b));
+    fn(b.dataset.v);
+  });
+}
+seg('#style', v => { state.style = v === 'line' ? 'line' : 'duotone'; document.body.classList.toggle('gold', v === 'gold'); render(); });
+seg('#size', v => { state.size = +v; render(); });
+seg('#theme', v => { document.documentElement.dataset.theme = v; });
+$('#q').addEventListener('input', e => { state.q = e.target.value; render(); });
+$('#main').addEventListener('click', async e => {
+  const c = e.target.closest('.card'); if (!c) return;
+  const i = ICONS.find(x => x.n === c.dataset.n);
+  const code = svgOf(i, 24);
+  try { await navigator.clipboard.writeText(code); toast(`Copied ${i.n}.svg`); } catch { toast('Copy blocked by browser — open svg/ folder instead'); }
+});
+let tt; function toast(m) { const t = $('#toast'); t.textContent = m; t.classList.add('show'); clearTimeout(tt); tt = setTimeout(() => t.classList.remove('show'), 1600); }
+$('#foot').textContent = 'Files: svg/line, svg/duotone, dist/sprite-*.svg, dist/aurum-icons.mjs, dist/react.mjs, dist/icons.json';
+render();
+</script>
+</body>
+</html>

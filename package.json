@@ -1,0 +1,19 @@
+{
+  "name": "aurum-icons",
+  "version": "1.0.0",
+  "description": "Luxury line and duotone SVG icon pack for accounting, finance, CRM and dashboard software.",
+  "type": "module",
+  "main": "dist/aurum-icons.mjs",
+  "exports": {
+    ".": "./dist/aurum-icons.mjs",
+    "./react": "./dist/react.mjs",
+    "./icons.json": "./dist/icons.json",
+    "./svg/*": "./svg/*"
+  },
+  "files": ["svg", "dist", "preview.html", "README.md"],
+  "scripts": {
+    "build": "node src/build.mjs"
+  },
+  "license": "UNLICENSED",
+  "private": true
+}

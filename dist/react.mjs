@@ -1,0 +1,16 @@
+// Aurum Icons React component — usage: <AurumIcon name="invoice" variant="duotone" size={20} />
+import { createElement } from 'react';
+import { icons } from './aurum-icons.mjs';
+export function AurumIcon({ name, variant = 'line', size = 24, strokeWidth = 1.5, title, className = '', ...rest }) {
+  const i = icons[name];
+  if (!i) return null;
+  return createElement('svg', {
+    xmlns: 'http://www.w3.org/2000/svg', width: size, height: size, viewBox: '0 0 24 24',
+    fill: 'none', stroke: 'currentColor', strokeWidth, strokeLinecap: 'round', strokeLinejoin: 'round',
+    className: ('aurum-icon aurum-' + name + ' ' + className).trim(),
+    role: title ? 'img' : undefined, 'aria-label': title, 'aria-hidden': title ? undefined : true,
+    dangerouslySetInnerHTML: { __html: (title ? '<title>' + title + '</title>' : '') + i[variant] },
+    ...rest,
+  });
+}
+export default AurumIcon;
