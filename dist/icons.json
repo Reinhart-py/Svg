@@ -5,7 +5,8 @@
   "stroke": 1.5,
   "styles": [
     "line",
-    "duotone"
+    "duotone",
+    "filled"
   ],
   "categories": [
     "Accounting & Ledger",

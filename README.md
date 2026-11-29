@@ -3,7 +3,7 @@
 A luxury SVG icon pack for accounting firms, accounting software, CRM, dashboards and similar business apps.
 
 * **115 icons** in **10 categories**
-* **2 styles:** `line` and `duotone`
+* **3 styles:** `line`, `duotone` and `filled`
 * **24 × 24 grid**, 1.5 px stroke, round corners and caps
 * Colour follows `currentColor`, so icons take the text colour wherever you put them
 
@@ -13,7 +13,7 @@ A luxury SVG icon pack for accounting firms, accounting software, CRM, dashboard
 
 ## See the icons
 
-Open `preview.html` in a browser. You can search, switch styles (Line, Duotone, Gold duotone), change the size, and switch between the Ivory and Midnight themes. Click any icon to copy its SVG code.
+Open `preview.html` in a browser. You can search, switch styles (Line, Duotone, Gold duotone, Filled), change the size, and switch between the Ivory and Midnight themes. Click any icon to copy its SVG code.
 
 The page needs a local web server for copy-to-clipboard to work:
 
@@ -31,12 +31,13 @@ Then open http://localhost:8766/preview.html
 |---|---|
 | `svg/line/*.svg` | One file per icon, outline style |
 | `svg/duotone/*.svg` | One file per icon, with a tinted fill layer |
-| `dist/sprite-line.svg`, `dist/sprite-duotone.svg` | All icons in one sprite file |
+| `svg/filled/*.svg` | One file per icon, solid single-colour style |
+| `dist/sprite-line.svg`, `dist/sprite-duotone.svg`, `dist/sprite-filled.svg` | All icons in one sprite file per style |
 | `dist/aurum-icons.mjs` | JavaScript module with every icon plus a `toSvg()` helper |
 | `dist/react.mjs` | `<AurumIcon />` React component |
 | `dist/icons.json` | Names, categories and search tags |
 | `preview.html` | Icon browser |
-| `src/` | Source: icon drawings, build script, preview template |
+| `src/` | Source: icon drawings, filled recipes, build script, preview template |
 
 ---
 
@@ -67,14 +68,18 @@ el.innerHTML = toSvg('pipeline', { style: 'duotone', size: 20, title: 'Sales pip
 
 ```jsx
 import { AurumIcon } from 'aurum-icons/react';
-<AurumIcon name="invoice" variant="duotone" size={20} />
+<AurumIcon name="invoice" variant="filled" size={20} />
 ```
+
+`variant` is `line`, `duotone` or `filled`.
 
 **Gold accent on duotone.** The duotone fill sits in a group with the class `aurum-accent`. Restyle it with CSS:
 
 ```css
 .aurum-accent { fill: #B8913A; opacity: .45; }
 ```
+
+**About the filled style.** Filled icons are one solid colour. The cut-out details are made with an SVG mask, so the icon still follows `currentColor`. Browsers, React and Figma all show them correctly. Each filled file has a mask id; `toSvg()` and `<AurumIcon />` make the id unique on every use, so it is safe to show the same icon many times on one page. If you paste the raw file inline many times yourself, give each copy its own id.
 
 Suggested brand colours: ink navy `#14213D` with champagne gold `#B8913A`. On dark backgrounds use `#F3EEE3` and `#D4B062`.
 
@@ -98,6 +103,7 @@ Suggested brand colours: ink navy `#14213D` with champagne gold `#B8913A`. On da
 ## Add or change an icon
 
 1. Edit `src/icons.mjs`. Each icon has a `name`, a category (`cat`), search `tags`, its `line` drawing, and an optional `accent` shape used for duotone.
+   Then add a recipe for the filled style in `src/filled.mjs`: which parts are solid, which details are cut out, and which objects sit on top.
 2. Rebuild everything:
 
 ```powershell

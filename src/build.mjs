@@ -4,6 +4,7 @@ import { mkdirSync, writeFileSync, rmSync, readFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { icons, categories } from './icons.mjs';
+import { buildFilled } from './filled.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const PKG = JSON.parse(readFileSync(join(ROOT, 'package.json'), 'utf8'));
@@ -20,7 +21,8 @@ for (const i of icons) {
 }
 
 const inner = (i, style) =>
-  style === 'duotone' && i.accent ? `${ACCENT_OPEN}${i.accent}</g>${i.line}` : i.line;
+  style === 'filled' ? buildFilled(i, `${PREFIX}-f-${i.name}`)
+  : style === 'duotone' && i.accent ? `${ACCENT_OPEN}${i.accent}</g>${i.line}` : i.line;
 const svg = (i, style) =>
   `<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" ${ATTRS} class="${PREFIX}-icon ${PREFIX}-${i.name}">${inner(i, style)}</svg>\n`;
 
@@ -28,7 +30,7 @@ const out = (p, s) => { mkdirSync(dirname(join(ROOT, p)), { recursive: true }); 
 rmSync(join(ROOT, 'svg'), { recursive: true, force: true });
 rmSync(join(ROOT, 'dist'), { recursive: true, force: true });
 
-const styles = ['line', 'duotone'];
+const styles = ['line', 'duotone', 'filled'];
 for (const style of styles) {
   for (const i of icons) out(`svg/${style}/${i.name}.svg`, svg(i, style));
   // Sprite: <svg><use href="sprite-line.svg#aurum-invoice"/></svg>
@@ -45,12 +47,13 @@ const meta = {
 out('dist/icons.json', JSON.stringify(meta, null, 2) + '\n');
 
 // ES module (framework-agnostic)
-const data = Object.fromEntries(icons.map(i => [i.name, { line: inner(i, 'line'), duotone: inner(i, 'duotone') }]));
+const data = Object.fromEntries(icons.map(i => [i.name, { line: inner(i, 'line'), duotone: inner(i, 'duotone'), filled: inner(i, 'filled') }]));
 out('dist/aurum-icons.mjs', `// Aurum Icons v${PKG.version} — generated, do not edit.
 export const ATTRS = ${JSON.stringify(ATTRS)};
 export const icons = ${JSON.stringify(data)};
 export const names = Object.keys(icons);
-/** Returns an SVG string. opts: { style: 'line'|'duotone', size: 24, strokeWidth: 1.5, className: '', title: '' } */
+let uid = 0;
+/** Returns an SVG string. opts: { style: 'line'|'duotone'|'filled', size: 24, strokeWidth: 1.5, className: '', title: '' } */
 export function toSvg(name, opts = {}) {
   const i = icons[name]; if (!i) throw new Error('Unknown Aurum icon: ' + name);
   const { style = 'line', size = 24, strokeWidth = 1.5, className = '', title = '' } = opts;
@@ -58,14 +61,15 @@ export function toSvg(name, opts = {}) {
   const label = title ? ' role="img" aria-label="' + title.replace(/"/g, '&quot;') + '"' : ' aria-hidden="true"';
   return '<svg xmlns="http://www.w3.org/2000/svg" width="' + size + '" height="' + size + '" viewBox="0 0 24 24" ' + a +
     ' class="${PREFIX}-icon ${PREFIX}-' + name + (className ? ' ' + className : '') + '"' + label + '>' +
-    (title ? '<title>' + title + '</title>' : '') + i[style] + '</svg>';
+    (title ? '<title>' + title + '</title>' : '') + i[style].replaceAll('${PREFIX}-f-' + name, '${PREFIX}-f-' + name + '-' + (++uid)) + '</svg>';
 }
 `);
 
 // React component (no JSX, no build step needed)
-out('dist/react.mjs', `// Aurum Icons React component — usage: <AurumIcon name="invoice" variant="duotone" size={20} />
+out('dist/react.mjs', `// Aurum Icons React component — usage: <AurumIcon name="invoice" variant="duotone" size={20} />  (variant: line | duotone | filled)
 import { createElement } from 'react';
 import { icons } from './aurum-icons.mjs';
+let uid = 0;
 export function AurumIcon({ name, variant = 'line', size = 24, strokeWidth = 1.5, title, className = '', ...rest }) {
   const i = icons[name];
   if (!i) return null;
@@ -74,7 +78,7 @@ export function AurumIcon({ name, variant = 'line', size = 24, strokeWidth = 1.5
     fill: 'none', stroke: 'currentColor', strokeWidth, strokeLinecap: 'round', strokeLinejoin: 'round',
     className: ('${PREFIX}-icon ${PREFIX}-' + name + ' ' + className).trim(),
     role: title ? 'img' : undefined, 'aria-label': title, 'aria-hidden': title ? undefined : true,
-    dangerouslySetInnerHTML: { __html: (title ? '<title>' + title + '</title>' : '') + i[variant] },
+    dangerouslySetInnerHTML: { __html: (title ? '<title>' + title + '</title>' : '') + i[variant].replaceAll('${PREFIX}-f-' + name, '${PREFIX}-f-' + name + '-' + (++uid)) },
     ...rest,
   });
 }
@@ -83,7 +87,7 @@ export default AurumIcon;
 
 // Preview page
 const tpl = readFileSync(join(ROOT, 'src/preview.template.html'), 'utf8');
-const previewData = icons.map(i => ({ n: i.name, c: i.cat, t: i.tags, l: inner(i, 'line'), d: inner(i, 'duotone') }));
+const previewData = icons.map(i => ({ n: i.name, c: i.cat, t: i.tags, l: inner(i, 'line'), d: inner(i, 'duotone'), f: inner(i, 'filled') }));
 out('preview.html', tpl
   .replace('/*__DATA__*/', `const CATS=${JSON.stringify(categories)};const ICONS=${JSON.stringify(previewData)};const VERSION=${JSON.stringify(PKG.version)};`));
 
